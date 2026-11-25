@@ -1,0 +1,99 @@
+*{
+     margin: 0%;
+   padding: 0%;
+   box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+nav{
+    height: 7%;
+    width: 100%;
+    background-color:#A710C7 ;
+    
+    display: flex;
+    justify-content: space-between;
+    padding: 2%;
+    
+}
+.left{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+     
+    gap: 20px;
+}
+
+.right{
+    display: flex;
+    justify-content: space-around;
+     align-items: center;
+    color: white;
+    gap: 20px;
+} 
+.b{
+    display: flex;
+    gap: 5px;
+}
+ .left i{
+    font-size: 20px;
+ }
+ nav2{
+    height: 7%;
+    width: 100%;
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3%;
+    
+ }
+ .center{
+    display: flex;
+    gap: 20px;
+ }
+ .color{
+    color: #e713b2;
+ }
+ .right button{
+    background-color: white;
+    box-shadow: 0 0 2px rgb(116, 112, 112);
+    border-radius: 5px;
+    padding: 10px;
+    border: none;
+ }
+#but4{
+    background-color: #AE18D2;
+    color: white;
+}
+.bigimg img{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+.bigimg p{
+   
+    position: absolute;
+    transform: translate(-50%,-50%);
+    margin-top: -15%;
+    margin-left: 10%;
+    color: white;
+  
+}
+#text{
+    font-size: 50px;
+    font-weight: bold;
+    padding-left: 400px;
+    padding-top: 150px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.left button{
+    background-color: #ff2c6b;
+    
+    border: none;
+    width: 120px;
+    margin: 0;
+    padding: 13px;
+}
